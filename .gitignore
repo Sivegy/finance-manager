@@ -1,0 +1,11 @@
+/target/
+/data/
+/my-data/
+/demo-data.json
+/backup/
+/reports/
+/wallet-backup.json
+/report.csv
+.idea/
+*.iml
+*.log

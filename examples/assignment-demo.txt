@@ -1,0 +1,21 @@
+register alice password123
+login alice password123
+category-add expense Еда
+category-add expense Развлечения
+category-add expense "Коммунальные услуги"
+category-add expense Такси
+category-add income Зарплата
+category-add income Бонус
+budget Еда 4000
+budget Развлечения 3000
+budget "Коммунальные услуги" 2500
+add expense Еда 300 2026-01-10 "Покупки"
+add expense Еда 500 2026-01-11 "Продукты"
+add expense Развлечения 3000 2026-01-12 "Досуг"
+add expense "Коммунальные услуги" 3000 2026-01-13 "Коммунальные услуги"
+add expense Такси 1500 2026-01-14 "Поездка"
+add income Зарплата 20000 2026-01-15 "Аванс"
+add income Зарплата 40000 2026-01-16 "Зарплата"
+add income Бонус 3000 2026-01-17 "Бонус"
+report - - -
+exit
