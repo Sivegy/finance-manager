@@ -1,0 +1,7 @@
+.git
+.idea
+target
+data
+my-data
+*.iml
+docker --version
